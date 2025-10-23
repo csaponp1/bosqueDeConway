@@ -1,0 +1,11 @@
+# Ignorar entorno virtual
+env/
+venv/
+.venv/
+
+# Otros archivos comunes a ignorar
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
